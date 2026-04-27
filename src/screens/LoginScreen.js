@@ -4,7 +4,7 @@ import { StyleSheet, View, Text } from "react-native";
 const LoginScreen = () => {
   return (
     <>
-      <Text>LoginScreen</Text>
+      <Text>LoginScreen here</Text>
     </>
   );
 };
